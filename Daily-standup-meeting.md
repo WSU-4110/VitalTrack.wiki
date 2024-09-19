@@ -11,7 +11,7 @@ As a team, refine the features and begin planning Sprint 1 tasks, including sett
 ### Issues: 
 General challenges with scheduling and aligning skill sets for specific technical tasks, ensuring everyone is comfortable with their roles.
 
-# September 10, 2024
+#Meeting 2: September 10, 2024
 Location: Lecture room (Prentis)
 Time: After lecture, 11:15 AM - 11:35 AM
 
