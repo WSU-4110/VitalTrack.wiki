@@ -34,7 +34,7 @@ Location: Microsoft Teams
 Time: 7:30pm-9:30pm
 
 ## Mary, Merwin, Mario, Kunjal, Imad:
-##Did:
+## Did:
 Reviewed and discussed all the project requirements (both functional and non-functional).
 Finalized the list of requirements, ensuring clarity and feasibility.
 Confirmed alignment on the scope and vision of the project.
@@ -45,6 +45,6 @@ Complete SRS form
 Begin planning for Sprint 1 based on the finalized requirements.
 Ensure proper categorization and prioritization of each requirement.
 
-##Issues:
+## Issues:
 Clarification was needed on some requirements to avoid ambiguity during implementation.
 Some confusion on what features are necessary
