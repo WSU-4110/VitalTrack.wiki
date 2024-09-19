@@ -10,3 +10,21 @@ All team members participated equally in planning the app. Discussions included 
 As a team, refine the features and begin planning Sprint 1 tasks, including setting up the project environment and identifying dependencies.
 ### Issues: 
 General challenges with scheduling and aligning skill sets for specific technical tasks, ensuring everyone is comfortable with their roles.
+
+# September 10, 2024
+Location: Lecture room (Prentis)
+Time: After lecture, 11:15 AM - 11:35 AM
+
+## Mary, Merwin, Mario, Kunjal, Imad:
+### Did:
+Reviewed the presentation slides for the upcoming project presentation.
+Assigned speaking roles for each team member, ensuring everyone knows what they are presenting.
+Confirmed and clarified individual responsibilities within the project, aligning tasks with the skills of each team member.
+Discussed and aligned on the project vision to ensure everyone is on the same page.
+### Plan:
+Finalize the presentation content and practice delivering it.
+Ensure that each team member has the resources they need to fulfill their project responsibilities.
+Continue to refine individual project tasks and begin initial project setup for Sprint 1.
+### Issues:
+There were some concerns about whether each team member has the right skill set for their assigned responsibilities, particularly with front-end and back-end tasks.
+Ensuring that everyone is comfortable with their roles and has sufficient knowledge to complete their tasks efficiently.
