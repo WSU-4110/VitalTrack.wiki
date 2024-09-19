@@ -1,4 +1,4 @@
-# September 5, 2024
+# Meeting 1: September 5, 2024
 Location: Undergraduate Library
 Time: After lecture from 11:30am- 12:00pm
 
