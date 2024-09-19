@@ -11,7 +11,7 @@ As a team, refine the features and begin planning Sprint 1 tasks, including sett
 ### Issues: 
 General challenges with scheduling and aligning skill sets for specific technical tasks, ensuring everyone is comfortable with their roles.
 
-# Meeting 2: September 10, 2024
+# Meeting 2: September 10th, 2024
 Location: Lecture room (Prentis)
 Time: After lecture, 11:15 AM - 11:35 AM
 
@@ -28,3 +28,23 @@ Continue to refine individual project tasks and begin initial project setup for 
 ### Issues:
 There were some concerns about whether each team member has the right skill set for their assigned responsibilities, particularly with front-end and back-end tasks.
 Ensuring that everyone is comfortable with their roles and has sufficient knowledge to complete their tasks efficiently.
+
+# Meeting 3: September 18th, 2024
+Location: Microsoft Teams
+Time: 7:30pm-9:30pm
+
+## Mary, Merwin, Mario, Kunjal, Imad:
+##Did:
+Reviewed and discussed all the project requirements (both functional and non-functional).
+Finalized the list of requirements, ensuring clarity and feasibility.
+Confirmed alignment on the scope and vision of the project.
+
+## Plan:
+Document the finalized requirements in the project’s GitHub repository.
+Complete SRS form
+Begin planning for Sprint 1 based on the finalized requirements.
+Ensure proper categorization and prioritization of each requirement.
+
+##Issues:
+Clarification was needed on some requirements to avoid ambiguity during implementation.
+Some confusion on what features are necessary
