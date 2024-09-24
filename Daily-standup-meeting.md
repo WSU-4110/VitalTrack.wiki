@@ -49,7 +49,7 @@ Ensure proper categorization and prioritization of each requirement.
 Clarification was needed on some requirements to avoid ambiguity during implementation.
 Some confusion on what features are necessary
 
-# Meeting 3: September 23rd, 2024
+# Meeting 4: September 23rd, 2024
 Location: Microsoft Teams
 Time: 7:30pm-9:30pm
 
