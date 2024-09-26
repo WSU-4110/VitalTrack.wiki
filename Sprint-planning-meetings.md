@@ -11,8 +11,8 @@ Features:
 6. Generate user improvement tips basis
 
 Roles:
-Merwin: Backend user authentication, Manage data from entries
-Mary: Entries page UI , Integrate user selections into backend
-Imad: Calendar Tab UI
-Kunjal: Analytics tab UI
-Mario: Set up backend development environment on local computer
+1. Merwin: Backend user authentication, Manage data from entries and user tips
+2. Mary: Entries page UI , Integrate user selections into backend
+3. Imad: Calendar Tab UI
+4. Kunjal: Analytics tab UI
+5. Mario: Set up backend development environment on local computer
