@@ -1,6 +1,6 @@
-Sunday September 22 : Sprint Planning #1
-Location: MS Teams
-Time: 7:30 - 8:00 pm
+# Sunday September 22 : Sprint Planning #1
+## Location: MS Teams
+## Time: 7:30 - 8:00 pm
 
 Features:
 1. User Authentication
