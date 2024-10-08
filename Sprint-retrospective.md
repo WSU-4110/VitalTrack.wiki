@@ -19,8 +19,8 @@ Time: 7:00 - 8:00pm
 ### Were there any roadblocks that slowed us down?
 - The lack of communication and last-minute task completion were the main issues. This delayed collaboration on certain components and affected the overall flow of the sprint.
 - Some confusion regarding the setup of the MongoDB environment caused minor delays as well.
-##What actions can we take to improve in the next sprint?
 
+## What actions can we take to improve in the next sprint?
 - Implement regular team updates, such as quick daily or every-other-day status reports, to keep everyone aligned on progress and challenges.
 - Break tasks down into smaller, manageable units with internal deadlines to avoid last-minute rushes.
 Assign responsibility for communication to ensure everyone is updated and aware of each other’s work.
