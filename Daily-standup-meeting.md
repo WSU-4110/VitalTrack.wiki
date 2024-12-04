@@ -1,3 +1,7 @@
+# SCRUM meetings occurred during lab on tuesdays from 5:30-7:10pm.
+## Mary, Merwin, Kunjal, Imad attended all meetings
+
+
 # Meeting 1: September 5th, 2024
 Location: Undergraduate Library
 Time: After lecture from 11:30am- 12:00pm
