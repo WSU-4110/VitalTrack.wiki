@@ -16,3 +16,23 @@ Roles:
 3. Imad: Calendar Tab UI
 4. Kunjal: Analytics tab UI
 5. Mario: Set up backend development environment on local computer
+
+# October 2nd : Sprint Planning #2
+## Location: MS Teams
+## Time: 7:30 - 8:00 pm
+
+Features:
+1. LLM's
+2. Entries page
+3. Calendar Page
+4. Analytics
+
+# October 30th : Sprint Planning #3
+## Location: MS Teams
+## Time: 7:30 - 8:00 pm
+
+Features:
+1. Notifications
+2. Enhanced User analytics
+3. Calendar page
+4. improved UI
