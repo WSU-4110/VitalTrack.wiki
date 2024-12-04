@@ -26,7 +26,48 @@ Time: 7:00 - 8:00pm
 Assign responsibility for communication to ensure everyone is updated and aware of each other’s work.
 
 
+# Meeting 2: October 29th, 2024
+Location: MS Teams
+Time: 7:00 - 8:00pm
 
+## Attendees: Mary, Merwin, Kunjal, Imad
+
+### What went well during this sprint?
+- Features are beginning to develop well
+- tasks are separated
+
+### What didn’t go well or caused challenges during this sprint?
+- Some bugs and lack of proper reviewal in PR's
+
+### What can we improve in the next sprint?
+- We need to communicate more frequently 
+
+### Were there any roadblocks that slowed us down?
+- There were gaps between when we would work on the features which caused some confusion when we would pick back up.
+
+### What actions can we take to improve in the next sprint?
+- Consistently work on the project so we dont leave things last minute or forget issues at hand
+
+
+
+# Meeting 2: November 26th, 2024
+Location: MS Teams
+Time: 7:00 - 7:30pm
+
+## Attendees: Mary, Merwin, Kunjal, Imad
+
+### What went well during this sprint?
+- Most features are done
+- UI has improved
+
+### What didn’t go well or caused challenges during this sprint?
+- We finished the project earlier than expected so we were left with minimal things left to do 
+
+### What can we improve in the future?
+- Spread out our timeline better and evenly
+
+### Were there any roadblocks that slowed us down?
+- Finding a proper time to meet besides class time
 
 
 
